@@ -1,4 +1,10 @@
-## Hi there 👋
+# Hi, I'm Moaz! 👋
+
+I'm a Computer Science student at Zagazig University.
+
+I'm working toward becoming a Data Engineer, with a growing interest in AI.
+
+**Languages:** Python · SQL
 
 <!--
 **moaz-sherif2004/Moaz-sherif2004** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -12,5 +18,5 @@ Here are some ideas to get you started:
 - 💬 Ask me about ...
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+- ⚡ Fun fact: ...yy
 -->
